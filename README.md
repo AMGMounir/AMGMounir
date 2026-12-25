@@ -1,8 +1,3 @@
-<p align="right">
-  <a href="./README.md">🇬🇧 English</a> |
-  <a href="./README.fr.md">🇫🇷 Français</a>
-</p>
-
 # Mounir AMGHAR
 
 Masters graduate at **Université Paris-Saclay**
