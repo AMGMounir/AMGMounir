@@ -5,13 +5,7 @@
 
 # Mounir AMGHAR
 
-**Software Engineering · Graphics Development · Systems · AI**
-
-I'm a software engineering student at **Université Paris-Saclay**, currently pursuing a Master's degree in MIAGE.
-
-I have a particular interest in real-time rendering, procedural graphics, and shader development.
-
-Beyond graphics, I'm interested in operating systems architecture, DevOps, and applied AI.
+Masters student at **Université Paris-Saclay**
 
 [Portfolio](https://endmnr.vercel.app) · [Email](mailto:end.munir@gmail.com)
 
@@ -41,7 +35,7 @@ Beyond graphics, I'm interested in operating systems architecture, DevOps, and a
 
 ### RELEVANT PROJECT
 
-**[Penumbra](https://endmunir.gumroad.com)**
+**[Penumbra](https://github.com/AMGMounir/Penumbra-Plugin/)**
 
 A plugin for Adobe After Effects that generates depth and normal maps from footage using Depth Anything V2, then uses them to recreate scene lighting through customizable 3D lights.
 
@@ -58,30 +52,3 @@ Customizable lighting, surface properties and scene shadows.
 GPU acceleration with CPU fallback.
 
 Technologies: C++ Python ONNX Runtime After Effects SDK Computer Vision GPU Acceleration
-
-
-### EXPERIENCE
-
-**Full-Stack Developer Intern — Arasoft IT Consulting**
-
-April 2025 – July 2025
-
-`JavaScript` `Node.js` `Azure` `CSS` `Docker`
-
-**Web Developer Intern — Arasoft IT Consulting**
-
-July 2025 – August 2025
-
-`JavaScript` `Node.js` `Azure` `CSS`
-
----
-
-### GET IN TOUCH
-
-Open to opportunities and collaborations in software engineering, graphics programming, shader development, and AI systems.
-
-Localisation : Paris, France
-
-Email : end.munir@gmail.com
-
-Website : https://endmnr.vercel.app
