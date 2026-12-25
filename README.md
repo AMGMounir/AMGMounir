@@ -13,7 +13,7 @@ Masters graduate at **Université Paris-Saclay**
 
 ### AREAS OF INTEREST
 
-`**Graphics Development**` `**Systems**` `**Artificial Intelligence**` `**DevOps**`
+**`Graphics Development` `Systems**` `Artificial Intelligence` `DevOps`**
 
 ### TECH STACK
 
