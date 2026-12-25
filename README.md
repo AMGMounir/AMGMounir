@@ -5,7 +5,7 @@
 
 # Mounir AMGHAR
 
-Masters student at **Université Paris-Saclay**
+Masters graduate at **Université Paris-Saclay**
 
 [Portfolio](https://endmnr.vercel.app) · [Email](mailto:end.munir@gmail.com)
 
@@ -13,11 +13,7 @@ Masters student at **Université Paris-Saclay**
 
 ### AREAS OF INTEREST
 
-- **Graphics Development** — GLSL, raymarching, SDFs, procedural rendering, real-time visual effects.
-- **Software Engineering** — Software architecture, full-stack development.
-- **Systems** — Operating systems architecture, low-level programming, performance optimization.
-- **Artificial Intelligence** — Applied AI, machine learning, large language models.
-- **DevOps** — Docker, cloud infrastructure, Azure.
+`**Graphics Development**` `**Systems**` `**Artificial Intelligence**` `**DevOps**`
 
 ### TECH STACK
 
