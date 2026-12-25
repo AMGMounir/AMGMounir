@@ -36,15 +36,9 @@ Masters graduate at **Université Paris-Saclay**
 A plugin for Adobe After Effects that generates depth and normal maps from footage using Depth Anything V2, then uses them to recreate scene lighting through customizable 3D lights.
 
 ***Key features:***
-
-Automatic normal map generation from depth data.
-
-Point, spot and parallel light sources.
-
-Temporal smoothing to reduce flickering.
-
-Customizable lighting, surface properties and scene shadows.
-
-GPU acceleration with CPU fallback.
-
-Technologies: C++ Python ONNX Runtime After Effects SDK Computer Vision GPU Acceleration
+- Automatic normal map generation from depth data.
+- Point, spot and parallel light sources.
+- Temporal smoothing to reduce flickering.
+- Customizable lighting, surface properties and scene shadows.
+- GPU acceleration with CPU fallback.
+- Technologies: C++ Python ONNX Runtime After Effects SDK Computer Vision GPU Acceleration
