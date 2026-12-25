@@ -38,4 +38,4 @@ A plugin for Adobe After Effects that generates depth and normal maps from foota
 - Temporal smoothing to reduce flickering.
 - Customizable lighting, surface properties and scene shadows.
 - GPU acceleration with CPU fallback.
-- Technologies: C++ Python ONNX Runtime After Effects SDK Computer Vision GPU Acceleration
+- Technologies: `C++` `Python` `ONNX Runtime` `AfterEffects SDK`
