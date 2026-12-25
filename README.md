@@ -27,9 +27,9 @@ Masters graduate at **Université Paris-Saclay**
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL" width="40" height="40">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="icons/express-dark.svg">
-  <img src="icons/express-light.svg" alt="Express.js" title="Express.js" width="40" height="40">
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="icons/express-dark.svg">
+    <img src="icons/express-light.svg" alt="Express.js" title="Express.js" width="40" height="40">
+  </picture>
 </p>
 
 **Web Development**
