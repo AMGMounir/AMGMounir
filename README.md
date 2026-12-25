@@ -21,11 +21,14 @@ Masters graduate at **Université Paris-Saclay**
 
 **Backend & Infrastructure**
 
-`Node.js` `Azure` `Docker`
+`Node.js` `Azure` `SQL` `Express.js`
 
 **Web Development**
 
 `HTML` `CSS` `JavaScript`
+
+**DevOPS & Project Management**
+`CI/CD` `Docker` `Git` `CMake` `Jira` `Trello` 
 
 ### RELEVANT PROJECT
 
