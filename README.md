@@ -50,7 +50,7 @@ Masters graduate at **Université Paris-Saclay**
 
 ### RELEVANT PROJECT
 
-**[Penumbra](https://github.com/AMGMounir/Penumbra-Plugin/)**
+**[PENUMBRA](https://github.com/AMGMounir/Penumbra-Plugin/)**
 
 A plugin for Adobe After Effects that generates depth and normal maps from footage using [Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2), then uses them to recreate scene lighting through customizable 3D lights.
 
