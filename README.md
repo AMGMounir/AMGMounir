@@ -6,14 +6,11 @@
 # Mounir AMGHAR
 
 Masters graduate at **Université Paris-Saclay**
+**`Graphics Development` , `Systems` , `Artificial Intelligence` , `DevOps`**
 
 [Portfolio](https://endmnr.vercel.app) · [Email](mailto:end.munir@gmail.com)
 
 ---
-
-### AREAS OF INTEREST
-
-**`Graphics Development` `Systems` `Artificial Intelligence` `DevOps`**
 
 ### TECH STACK
 
