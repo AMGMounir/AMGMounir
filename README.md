@@ -28,6 +28,7 @@ Masters graduate at **Université Paris-Saclay**
 `HTML` `CSS` `JavaScript`
 
 **DevOPS & Project Management**
+
 `CI/CD` `Docker` `Git` `CMake` `Jira` `Trello` 
 
 ### RELEVANT PROJECT
